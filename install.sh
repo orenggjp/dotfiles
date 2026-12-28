@@ -22,6 +22,10 @@ link_item() {
     echo "Linked: $dest -> $src"
 }
 
+if [[ "${1:-}" == "--packages" ]]; then
+    bash "$DOTFILES_DIR/scripts/install-packages.sh"
+fi
+
 echo "=== Installing Linux Mint Dotfiles ==="
 
 # 1. Shell configs
