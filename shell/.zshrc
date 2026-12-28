@@ -22,3 +22,4 @@ alias reload='source ~/.zshrc && echo "Zsh reloaded!"'
 
 # Initialize Starship prompt
 eval "$(starship init zsh)"
+alias reload-css='gsettings set org.cinnamon.theme name "Mint-Y-Dark" && gsettings set org.cinnamon.theme name "OrenguRice" && echo "Cinnamon CSS reloaded!"'

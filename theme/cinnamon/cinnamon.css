@@ -1,0 +1,98 @@
+/* OrenguRice — Custom Linux Mint Cinnamon Theme */
+
+stage {
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 10pt;
+    color: #e2e8f0;
+}
+
+/* Top / Bottom Panel */
+.panel-top, .panel-bottom, .panel-left, .panel-right {
+    background-color: rgba(17, 19, 26, 0.90);
+    border: 1px solid #334155;
+    color: #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* Open Window Buttons on the Panel */
+.window-list-item-box {
+    background-color: transparent;
+    border-radius: 8px;
+    padding: 2px 8px;
+    margin: 3px 2px;
+    color: #94a3b8;
+    transition-duration: 150ms;
+}
+
+.window-list-item-box:hover {
+    background-color: rgba(30, 41, 59, 0.85);
+    color: #e2e8f0;
+}
+
+.window-list-item-box:focus,
+.window-list-item-box:active {
+    background-color: #1e293b;
+    border-bottom: 2px solid #f59e0b;
+    color: #f59e0b;
+    font-weight: bold;
+}
+
+/* Workspace Switcher */
+.workspace-button {
+    border-radius: 6px;
+    padding: 2px 8px;
+    margin: 3px 2px;
+    color: #94a3b8;
+}
+
+.workspace-button:outlined {
+    background-color: #1e293b;
+    border: 1px solid #f59e0b;
+    color: #f59e0b;
+}
+
+/* Popups, Calendar, & Right-Click Menus */
+.popup-menu-boxpointer, .popup-menu {
+    background-color: rgba(17, 19, 26, 0.96);
+    border: 2px solid #f59e0b;
+    border-radius: 12px;
+    color: #e2e8f0;
+    padding: 6px;
+}
+
+.popup-menu-item {
+    padding: 7px 12px;
+    border-radius: 8px;
+}
+
+.popup-menu-item:active {
+    background-color: #1e293b;
+    color: #f59e0b;
+}
+
+/* App Menu & Search Entry */
+.menu-favorites-box, .menu-categories-box, .menu-applications-box {
+    background-color: transparent;
+}
+
+.menu-search-entry {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    color: #e2e8f0;
+    caret-color: #f59e0b;
+}
+
+.menu-search-entry:focus {
+    border: 1px solid #f59e0b;
+}
+
+/* System Notifications */
+#notification {
+    background-color: rgba(17, 19, 26, 0.95);
+    border: 2px solid #f59e0b;
+    border-radius: 12px;
+    padding: 12px;
+    color: #e2e8f0;
+}
