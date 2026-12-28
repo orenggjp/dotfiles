@@ -52,4 +52,6 @@ if command -v gsettings >/dev/null 2>&1; then
     echo "Set Kitty as default Cinnamon terminal"
 fi
 
+link_item "$DOTFILES_DIR/system/theme-switcher.desktop" "$HOME/.local/share/applications/theme-switcher.desktop"
+
 echo "=== Done! ==="
