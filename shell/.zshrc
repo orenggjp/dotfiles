@@ -54,3 +54,4 @@ dotpush() {
     local msg="${1:-chore: update dotfiles}"
     (cd ~/dotfiles && git add . && git commit -m "$msg" && git push)
 }
+if [[ -o interactive ]] && command -v fastfetch >/dev/null 2>&1; then fastfetch; fi

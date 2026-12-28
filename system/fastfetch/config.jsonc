@@ -1,0 +1,33 @@
+{
+    "$schema": "https://github.com",
+    "logo": {
+        "source": "linuxmint_small",
+        "padding": {
+            "top": 1,
+            "right": 3
+        }
+    },
+    "display": {
+        "separator": " ❯ ",
+        "color": {
+            "keys": "cyan",
+            "title": "bold_cyan"
+        }
+    },
+    "modules": [
+        "title",
+        "separator",
+        "os",
+        "kernel",
+        "uptime",
+        "packages",
+        "shell",
+        "de",
+        "theme",
+        "terminal",
+        "cpu",
+        "memory",
+        "break",
+        "colors"
+    ]
+}

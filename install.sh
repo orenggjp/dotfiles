@@ -33,6 +33,7 @@ link_item "$DOTFILES_DIR/starship.toml" "$CONFIG_DIR/starship.toml"
 link_item "$DOTFILES_DIR/terminal/kitty" "$CONFIG_DIR/kitty"
 link_item "$DOTFILES_DIR/launcher/rofi" "$CONFIG_DIR/rofi"
 link_item "$DOTFILES_DIR/editor/nvim" "$CONFIG_DIR/nvim"
+link_item "$DOTFILES_DIR/system/fastfetch" "$CONFIG_DIR/fastfetch"
 
 # 3. Custom Cinnamon CSS Theme
 link_item "$DOTFILES_DIR/theme/cinnamon" "$HOME/.themes/$THEME_NAME/cinnamon"
