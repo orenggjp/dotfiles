@@ -44,4 +44,10 @@ for script in "$DOTFILES_DIR"/scripts/*.sh; do
     link_item "$script" "$HOME/.local/bin/$(basename "${script%.sh}")"
 done
 
+# 5. Cinnamon Desktop Preferences
+if command -v gsettings >/dev/null 2>&1; then
+    gsettings set org.cinnamon.desktop.default-applications.terminal exec 'kitty'
+    echo "Set Kitty as default Cinnamon terminal"
+fi
+
 echo "=== Done! ==="
