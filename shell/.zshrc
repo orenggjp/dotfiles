@@ -55,3 +55,7 @@ dotpush() {
     (cd ~/dotfiles && git add . && git commit -m "$msg" && git push)
 }
 if [[ -o interactive ]] && command -v fastfetch >/dev/null 2>&1; then fastfetch; fi
+
+# Fish-like ghost-text suggestions & live command syntax highlighting
+[ -f /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh ] && source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+[ -f /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ] && source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
